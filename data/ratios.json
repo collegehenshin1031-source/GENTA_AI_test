@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 00:38:35",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02 00:58:43",
+  "date": "2027-01-02",
   "market_cap_range": "300億〜2000億円",
   "total_count": 59,
   "all_count": 865,
@@ -36,7 +36,7 @@
         "range_compression": 0.0,
         "lower_shadow": 47.5
       },
-      "flow_streak_high": 1,
+      "flow_streak_high": 2,
       "reorg_score": 78.9,
       "event_score": 0.0,
       "display_state": "要監視",
@@ -46,7 +46,8 @@
       "tags": [
         "上側ゾーン",
         "要監視",
-        "出来高変化"
+        "出来高変化",
+        "継続2日"
       ]
     },
     "9842.T": {
@@ -110,7 +111,7 @@
         "range_compression": 10.2,
         "lower_shadow": 58.5
       },
-      "flow_streak_high": 1,
+      "flow_streak_high": 2,
       "reorg_score": 71.2,
       "event_score": 0.0,
       "display_state": "要監視",
@@ -120,7 +121,8 @@
       "tags": [
         "下側ゾーン",
         "要監視",
-        "出来高変化"
+        "出来高変化",
+        "継続2日"
       ]
     },
     "8276.T": {
@@ -2130,7 +2132,7 @@
         "range_compression": 0.0,
         "lower_shadow": 47.5
       },
-      "flow_streak_high": 1,
+      "flow_streak_high": 2,
       "reorg_score": 78.9,
       "event_score": 0.0,
       "display_state": "要監視",
@@ -2140,7 +2142,8 @@
       "tags": [
         "上側ゾーン",
         "要監視",
-        "出来高変化"
+        "出来高変化",
+        "継続2日"
       ]
     },
     "9842.T": {
@@ -2204,7 +2207,7 @@
         "range_compression": 10.2,
         "lower_shadow": 58.5
       },
-      "flow_streak_high": 1,
+      "flow_streak_high": 2,
       "reorg_score": 71.2,
       "event_score": 0.0,
       "display_state": "要監視",
@@ -2214,7 +2217,8 @@
       "tags": [
         "下側ゾーン",
         "要監視",
-        "出来高変化"
+        "出来高変化",
+        "継続2日"
       ]
     },
     "8276.T": {
@@ -5833,8 +5837,8 @@
       "name": "オイレス工業",
       "price": 2551.0,
       "volume": 66100,
-      "avg_volume": 91860,
-      "vol_ratio": 0.72,
+      "avg_volume": 96379,
+      "vol_ratio": 0.69,
       "shares_outstanding": 29819934,
       "shares_outstanding_is_estimated": false,
       "volume_of_shares_pct": 0.222,
@@ -5845,12 +5849,12 @@
       "in_cap_range": true,
       "level": 1,
       "ma_score": 41.3,
-      "flow_score": 27.4,
+      "flow_score": 27.2,
       "flow_details": {
-        "flow_score": 27.4,
+        "flow_score": 27.2,
         "vol_anomaly": 0.0,
         "price_stability": 71.6,
-        "absorption": 14.4,
+        "absorption": 13.8,
         "range_compression": 0.0,
         "lower_shadow": 58.5
       },
@@ -5858,9 +5862,9 @@
       "reorg_score": 72.5,
       "event_score": 0.0,
       "display_state": "観測中",
-      "support_price": 2857.6,
-      "support_upper": 2934.1,
-      "support_gap_pct": -10.7,
+      "support_price": 2719.8,
+      "support_upper": 2792.3,
+      "support_gap_pct": -6.2,
       "tags": [
         "下側ゾーン"
       ]
